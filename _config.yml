@@ -15,7 +15,7 @@ title: Luke Monson's Portfolio # This is what shows up in the tab of the browser
 name: Luke Monson
 headline: Mechanical Engineering Student @ UTDallas
 description: >- # dont remove this line. this will ignore all new lines until the next section
-  A passionate Mechanical Engineer with CAD, prototyping, technical writing, and data analysis skills.
+  AMechanical Engineering Student @ UTDallas with CAD, prototyping, technical writing, and data analysis skills.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpg
