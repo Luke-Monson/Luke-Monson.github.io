@@ -29,8 +29,8 @@ resume-url: /assets/Resume.pdf
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin:   https://www.linkedin.com/in/luke-monson-591a67438/ 
-  github:     https://github.com/Luke-Monson 
+  linkedin:   luke-monson-591a67438/ 
+  github:     Luke-Monson 
   stackoverflow:       # https://stackoverflow.com/users/{your url slug}
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
