@@ -7,14 +7,23 @@ skills:
   - FDM Prototyping
   - Modular Circuit Design
   - Arduino IDE
-main-image: /Groundhog.jpg
+main-image: /Groundhog.webp
 ---
 ## The Challenge:
 Design, build, and code a Bluetooth controlled car that can be controlled from a laptop at a range of 200m.
 ## The Solution: 
 A small 3d printed tracked vehicle that uses an ESP-32 WROOM-32U module, an external antenna, two DC 
-motors, a L298N motor controller, and a LiPo battery to achieve a maximum control range of 300m. A second ESP-32 module is used to control the car from a laptop
+motors, a L298N motor controller, and a LiPo battery to achieve a maximum control range of 200m. A second ESP-32 module is used to control the car from a laptop.
+## Highlights
+
+- Fully 3d printed chassis & tracks.
+- 200m LOS control range
+- Laptop-controlled
+- Fully open source CAD(SLDASM & STEP)
 ## Project Results:
-A prototype was built that was able to be controlled from 200m in a straight line.
+- A prototype was built that was able to be controlled from 200m in a straight line. 
+- Published to GitHub and Thingiverse; Featured by the Thingiverse Editorial Team
 ## Links:
-[CAD Files](https://drive.google.com/file/d/1whvBVj5lVQ-72l2w2Kw9lDjCVCT2aFIE/view?usp=sharing)
+[GitHub Repo & Open Source CAD Files](https://github.com/Luke-Monson/Groundhog-Bluetooth-Controlled-Tank)
+
+[Thingiverse](https://www.thingiverse.com/thing:7456215)
